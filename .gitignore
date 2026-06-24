@@ -1,0 +1,15 @@
+# 头像占位文件
+avatars/.gitkeep
+
+# 依赖/锁文件
+node_modules/
+*.lock
+package-lock.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

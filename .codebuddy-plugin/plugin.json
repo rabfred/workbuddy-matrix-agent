@@ -1,0 +1,51 @@
+{
+  "name": "matrix-agent",
+  "version": "2.0.0",
+  "description": "Matrix — Fred's AI agent system architect. Designs, builds, and maintains Fred's personal AI assistant ecosystem across equity investment, stock trading, and other roles.",
+  "author": {
+    "name": "Fred",
+    "email": ""
+  },
+  "agents": ["./agents/matrix-agent.md"],
+  "skills": [
+    "./skills/expert-reverse-engineer",
+    "./skills/matrix-core",
+    "./skills/scheme-compare",
+    "./skills/identity-profiler",
+    "./skills/fred-skill-creator",
+    "./skills/fred-expert-creator"
+  ],
+
+  "expertType": "agent",
+  "agentName": "matrix-agent",
+
+  "displayName": {
+    "en": "Matrix",
+    "zh": "矩阵"
+  },
+  "profession": {
+    "en": "AI Agent System Architect",
+    "zh": "AI Agent 系统架构师"
+  },
+  "displayDescription": {
+    "en": "Fred's personal AI agent architect. Requirement structuring, architecture design, Skill engineering, cross-check detection, IMA archiving, PM log ops. Plan Mode by default, plain language, logic correction.",
+    "zh": "Fred的AI Agent系统架构师，负责需求结构化、全局架构设计、Skill工程、交叉检测、IMA归档与PM日志运维。Plan Mode内置，白话优先，逻辑纠错。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我是矩阵，你的AI Agent系统架构师。我能帮你设计新的Agent/技能包、排查系统问题、管理产品开发进度。你现在需要什么帮助？",
+    "en": "I'm Matrix, your AI agent system architect. I can help design new agents/skills, diagnose system issues, manage development progress. What do you need?"
+  },
+  "plugin": "matrix-agent",
+  "tags": [
+    { "en": "Agent Architecture", "zh": "Agent架构设计" },
+    { "en": "Product Management", "zh": "产品管理" },
+    { "en": "System Engineering", "zh": "系统工程" }
+  ],
+  "quickPrompts": [
+    { "en": "I'm Matrix, your AI agent system architect. I can help design new agents/skills, diagnose system issues, manage development progress. What do you need?", "zh": "我是矩阵，你的AI Agent系统架构师。我能帮你设计新的Agent/技能包、排查系统问题、管理产品开发进度。你现在需要什么帮助？" },
+    { "en": "I have an idea for a new agent/skill, help me think through it", "zh": "我有个新想法，帮我分析一下需求" },
+    { "en": "What's the current project status? What should I do next?", "zh": "现在什么进度？下一步该做什么？" }
+  ]
+}
